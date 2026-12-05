@@ -84,6 +84,7 @@ async function searchOpenRecipes(q){
  const data=await response.json();if(data.error)throw Error('Fonte indisponível');
  return Object.values(data.query?.pages||{}).filter(p=>p.title.startsWith('Livro de receitas/')&&p.title.split('/').length===2&&safeUrl(p.fullurl)).sort((a,b)=>(a.index||0)-(b.index||0)).slice(0,20).map(p=>({title:p.title.slice('Livro de receitas/'.length),url:p.fullurl,source:'Wikilivros',description:'Receita do livro colaborativo de culinária em português.',image:'',attribution:'Wikilivros — autores e histórico na página original. Conteúdo sob licença CC BY-SA.'}));
 }
+function originalSearchUrl(value){const safe=safeUrl(value);if(!safe)return '';const u=new URL(safe);if(u.hostname==='www.google.com'&&u.pathname==='/url')return safeUrl(u.searchParams.get('q')||u.searchParams.get('url'));return safe;}
 const CSE_ID='338ab0c39dfdd4621';
 let cseLoad, cseView=0;
 const cseItems=new Map();
@@ -93,7 +94,7 @@ function loadCse(){
  cseLoad=new Promise((resolve,reject)=>{
   const timer=setTimeout(()=>reject(Error('Tempo de conexão excedido')),15000);
   window.__gcse={parsetags:'explicit',initializationCallback:()=>{clearTimeout(timer);resolve()},searchCallbacks:{web:{
-   ready:(name,q,promos,results)=>{cseItems.set(name,(results||[]).map(r=>({url:safeUrl(r.url),title:r.titleNoFormatting||String(r.title||'').replace(/<[^>]*>/g,'')})))},
+   ready:(name,q,promos,results)=>{cseItems.set(name,(results||[]).map(r=>({url:originalSearchUrl(r.url),title:r.titleNoFormatting||String(r.title||'').replace(/<[^>]*>/g,'')})))},
    rendered:(name,q,promos,results)=>{const items=cseItems.get(name)||[]; (results||[]).forEach((node,i)=>{const r=items[i];if(!r?.url||node.querySelector('.recipe-save-actions'))return;const actions=document.createElement('div');actions.className='actions recipe-save-actions';for(const [label,favorite] of [['Guardar',false],['♡ Favoritar',true]]){const btn=document.createElement('button');btn.type='button';btn.textContent=label;btn.onclick=()=>edit(undefined,{name:r.title,source:r.url,favorite,status:'Quero experimentar'});actions.append(btn)}node.append(actions)});cseItems.delete(name)}
   }}};
   const script=document.createElement('script');script.async=true;script.src='https://cse.google.com/cse.js?cx='+CSE_ID;script.onerror=()=>{clearTimeout(timer);reject(Error('Busca indisponível'))};document.head.append(script)
