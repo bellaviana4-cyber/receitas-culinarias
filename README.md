@@ -16,6 +16,11 @@ O objetivo é tornar a organização culinária tão simples quanto abrir um cad
 - **Meu caderno:** criar, editar e organizar receitas por ingredientes, categoria e ocasião (refeições ou cafés da manhã/tarde).
 - **Explorar:** pesquisar automaticamente em 11 fontes culinárias pelo Google Programmable Search, incluindo TudoGostoso, Receitas Globo, Receiteria, Panelinha e Receitas Nestlé.
 - **Importar:** ao guardar uma receita online, tentar preencher ingredientes, preparo, tempo e porções a partir dos dados estruturados da fonte. É possível editar tudo antes de salvar, ou guardar somente o link e completar manualmente.
+- **Modo cozinha:** marque ingredientes e avance pelo preparo etapa por etapa.
+- **Porções:** ajuste quantidades iniciais (números, frações, decimais e intervalos), mantendo a receita original. Medidas ambíguas e quantidades a gosto devem ser revisadas.
+- **Compras:** reúna receitas e marque os ingredientes já comprados; itens ficam agrupados por receita, nas porções escolhidas.
+- **Fotos próprias:** selecione uma imagem do aparelho, que será compactada em JPEG e armazenada junto à receita. Uma foto por receita, no máximo cerca de 100 KB codificados.
+- **Avaliações:** registre uma nota de 1 a 5 estrelas e comentários sobre o que gostou ou mudaria.
 - **Favoritos:** reunir as receitas preferidas.
 - **Família:** identificar e preservar receitas com significado afetivo.
 - **Sincronização:** entrar na mesma conta em diferentes dispositivos para acessar o próprio caderno.
@@ -61,7 +66,7 @@ Abra o endereço do aplicativo no navegador e use **Instalar aplicativo** ou **A
 
 A publicação HTTPS, pesquisa online com múltiplas fontes e abertura do formulário a partir dos resultados foram testadas. A autenticação apresentou estado sincronizado no navegador; teste completo entre aparelhos permanece pendente. A importação foi implementada e implantada, com disponibilidade dependente de cada fonte.
 
-Possíveis evoluções: lista de compras, planejamento semanal, fotos próprias, ajuste de porções e modo de preparo com etapas marcáveis.
+Possíveis evoluções: planejamento semanal, várias fotos por receita e consolidação inteligente de ingredientes compatíveis na lista de compras. A nova versão inclui modo cozinha, porções, compras, foto própria e avaliação; o ajuste de quantidades foi validado com exemplos de frações, decimais e intervalos.
 
 ---
 
