@@ -6,11 +6,11 @@
 
 ## Sobre o projeto
 
-Desde pequena, lembro dos cadernos de receitas da minha mãe e da minha avó. Neles, elas anotavam as receitas que faziam, as que gostavam e até algumas adaptações que iam fazendo com o tempo.
+Eu gosto muito de cozinhar e sempre acabo salvando receitas que encontro por aí e quero experimentar. Quando pensei em criar um aplicativo para organizar essas receitas, lembrei de uma coisa da minha infância: minha mãe e minha vó compartilhavam um caderninho de receitas, onde anotavam os pratos que faziam e as receitas que queriam guardar.
 
-Foi daí que surgiu a ideia do À mesa: criar o meu próprio caderno de receitas, mas em um formato digital. Queria ter um lugar onde pudesse guardar tanto as receitas da minha família quanto aquelas que encontro na internet e quero testar, além de registrar como elas ficaram e o que faria diferente da próxima vez.
+Foi dessa lembrança que surgiu o À mesa. Quis criar uma versão digital desse caderninho, onde pudesse reunir as receitas da minha família, guardar novas descobertas e fazer minhas próprias anotações e adaptações.
 
-Com o tempo, fui adicionando outras funcionalidades para facilitar também a organização das refeições e das compras do dia a dia. A ideia é conseguir fazer tudo isso em um só lugar, tanto pelo computador quanto pelo celular.
+Aos poucos, fui acrescentando algumas funcionalidades que também fazem sentido para a minha rotina na cozinha, como o planejamento das refeições e a lista de compras.
 
 ## O que dá para fazer no À mesa?
 
